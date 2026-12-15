@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/ivanbanal/module_6_part3-transactions:6c9b58c9cc00458a59bb7aad397a76a35ef9972d
+          image: ghcr.io/ivanbanal/module_6_part3-transactions:53d37a37e73269fca53600e96586b23aff4370ab
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
